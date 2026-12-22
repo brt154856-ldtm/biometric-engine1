@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Biometric Engine — an experimental digital identity concept." />
+    <title>BIOMETRIC ENGINE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topelement">
+      <button class="runbioscan">RUN BIO-SCAN</button>
+      <div class="systemonline">
+        <span class="onlineindicator"></span>
+        <span class="systemonlinetext">SYSTEM ONLINE</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="wheel-stage" aria-label="Biometric engine">
+        <img class="animated-wheel" src="Animacionrueda.svg" alt="Rueda biométrica animada" />
+        <div class="frame-track" aria-hidden="true">
+          <svg class="frame-track__motion" viewBox="0 0 100 100" preserveAspectRatio="none">
+            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
+            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" begin="-0.2s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
+            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" begin="-0.4s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
+            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" begin="-0.6s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
+            <rect class="frame-track__square frame-track__square--large" width="8" height="8" x="-4" y="-4"><animateMotion dur="6s" begin="-0.8s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
+          </svg>
+        </div>
+      </section>
+
+      <section class="boot-screen" aria-label="Biometric scan initialization">
+        <header class="boot-screen__header">
+          <div class="loading-status"><span class="loading-status__light"></span><span>LOADING...</span></div>
+          <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
+        </header>
+        <div class="boot-screen__body">
+          <div class="boot-log"><p>ESTABLISHING<br />SECURE STREAM...<br />(OK)<br />PARSING INPUT<br />VECTOR: 2048-BIT<br />HASH<br />EXTRACTING NODAL<br />GEOMETRY... 99.4%<br />ACCURACY<br />MATCHING AGAINST<br />CORE DATABASE<br />(NODE-07)</p></div>
+          <img class="butterfly" src="mariposa.svg" alt="Digital butterfly biometric scan" />
+          <div class="engine-label"><p>(SYS.INIT)</p><p>BIOMETRIC.SCAN.ENGINE</p><p>V4.02</p></div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
