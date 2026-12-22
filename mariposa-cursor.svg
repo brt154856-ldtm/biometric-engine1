@@ -1,0 +1,12 @@
+<!-- ИИ: Claude нарисовал эту картинку по макету. Запись №3 в README -->
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="25" viewBox="-3 -3 64 50" fill="#000" stroke="#f5f5f5" stroke-width="5" paint-order="stroke">
+  <g id="half">
+    <path fill="none" stroke-width="7" d="M18 .7H21.2V3.9H18ZM21.2 3.9L27 9.7V14" />
+    <path fill="none" stroke="#000" stroke-width="2.6" d="M18 .7H21.2V3.9H18ZM21.2 3.9L27 9.7V14" />
+    <path d="M0 2H11L23 14V20H26V22H15V23H5.5V20H2V18H0Z" />
+    <path d="M11.5 26H26V27H23V34L14 44H5.5V32Z" />
+  </g>
+  <use href="#half" transform="translate(58) scale(-1 1)" />
+  <path d="M26 14H32V20H33.5V26H32V37H26V26H24.5V20H26Z" />
+  <path stroke="none" d="M22 20H36V22H22ZM22 26H36V27H22Z" />
+</svg>

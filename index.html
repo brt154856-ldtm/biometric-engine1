@@ -1,37 +1,37 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Biometric Engine — an experimental digital identity concept." />
-    <title>BIOMETRIC ENGINE</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-  </head>
-  <body>
-    <header class="topelement">
-      <button class="runbioscan">RUN BIO-SCAN</button>
-      <div class="systemonline">
-        <span class="onlineindicator"></span>
-        <span class="systemonlinetext">SYSTEM ONLINE</span>
-      </div>
-    </header>
 
-    <main>
-      <div class="visual-sections">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Biometric Engine — an experimental digital identity concept." />
+  <title>BIOMETRIC ENGINE</title>
+  <link rel="icon" href="mariposa-cursor.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Pixelify+Sans&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ИИ: Claude переписал этот блок короче. Запись №4 в README -->
+  <header class="top-bar">
+    <button class="scan-button" type="button">RUN BIO-SCAN</button>
+    <div class="system-status"><span class="system-status__light"></span>SYSTEM ONLINE</div>
+  </header>
+
+  <main>
+    <!-- ИИ: Claude поставил две панели рядом и переписал их код короче. Записи №2, №4 в README -->
+    <div class="scan-pair">
       <section class="wheel-stage" aria-label="Biometric engine">
-        <img class="animated-wheel" src="Animacionrueda.svg" alt="Rueda biométrica animada" />
-        <div class="frame-track" aria-hidden="true">
-          <svg class="frame-track__motion" viewBox="0 0 100 100" preserveAspectRatio="none">
-            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
-            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" begin="-0.2s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
-            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" begin="-0.4s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
-            <rect class="frame-track__square" width="6" height="6" x="-3" y="-3"><animateMotion dur="6s" begin="-0.6s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
-            <rect class="frame-track__square frame-track__square--large" width="8" height="8" x="-4" y="-4"><animateMotion dur="6s" begin="-0.8s" repeatCount="indefinite" path="M 0 0 H 100 V 100 H 0 Z" /></rect>
-          </svg>
-        </div>
+        <img class="animated-wheel" src="Animacionrueda.svg" alt="Animated biometric wheel" />
+        <svg class="frame-track" viewBox="0 0 110 100" preserveAspectRatio="none" aria-hidden="true">
+          <rect class="path-square" width="6" height="6" x="-3" y="-3" style="--start: 14" />
+          <rect class="path-square" width="6" height="6" x="-3" y="-3" style="--start: 28" />
+          <rect class="path-square" width="6" height="6" x="-3" y="-3" style="--start: 42" />
+          <rect class="path-square" width="6" height="6" x="-3" y="-3" style="--start: 56" />
+          <rect class="path-square" width="8" height="8" x="-4" y="-4" style="--start: 70" />
+        </svg>
       </section>
 
       <section class="boot-screen" aria-label="Biometric scan initialization">
@@ -40,89 +40,109 @@
           <div class="window-controls" aria-hidden="true"><i></i><i></i><i></i></div>
         </header>
         <div class="boot-screen__body">
-          <div class="boot-log"><p>ESTABLISHING<br />SECURE STREAM...<br />(OK)<br />PARSING INPUT<br />VECTOR: 2048-BIT<br />HASH<br />EXTRACTING NODAL<br />GEOMETRY... 99.4%<br />ACCURACY<br />MATCHING AGAINST<br />CORE DATABASE<br />(NODE-07)</p></div>
+          <p class="boot-log">
+            ESTABLISHING<br />
+            SECURE STREAM...<br />
+            (OK)<br />
+            PARSING INPUT<br />
+            VECTOR: 2048-BIT<br />
+            HASH<br />
+            EXTRACTING NODAL<br />
+            GEOMETRY... 99.4%<br />
+            ACCURACY<br />
+            MATCHING AGAINST<br />
+            CORE DATABASE<br />
+            (NODE-07)
+          </p>
           <img class="butterfly" src="mariposa.svg" alt="Digital butterfly biometric scan" />
-          <div class="engine-label"><p>(SYS.INIT)</p><p>BIOMETRIC.SCAN.ENGINE</p><p>V4.02</p></div>
+          <p class="engine-label">(SYS.INIT)<br />BIOMETRIC.SCAN.ENGINE<br />V4.02</p>
         </div>
       </section>
-      </div>
+    </div>
 
-      <section class="title-section" aria-labelledby="engine-title">
-        <div class="title-rail title-rail--top" aria-hidden="true">
-          <div class="rail-group">
-            <span class="rail-square rail-square--small"></span>
-            <span class="rail-square rail-square--large"></span>
-            <span class="rail-square rail-square--small"></span>
-          </div>
+    <!-- ИИ: Claude написал этот блок. Записи №2, №4 в README -->
+    <section class="hero">
+      <div class="rail" aria-hidden="true">
+        <div class="rail__runner">
+          <i class="rail__square rail__square--small"></i>
+          <i class="rail__square rail__square--large"></i>
+          <i class="rail__square rail__square--medium"></i>
         </div>
-        <h1 class="engine-title" id="engine-title">
-          <span class="engine-title__biometric">BIOMETRIC</span>
-          <span class="engine-title__engine">ENGINE</span>
-        </h1>
-        <div class="title-rail title-rail--bottom" aria-hidden="true">
-          <div class="rail-group">
-            <span class="rail-square rail-square--large"></span>
-            <span class="rail-square rail-square--small"></span>
-            <span class="rail-square rail-square--small"></span>
-          </div>
+      </div>
+      <h1 class="hero__title"><span class="hero__biometric">BIOMETRIC</span> <span class="hero__engine">ENGINE</span>
+      </h1>
+      <div class="rail rail--reverse" aria-hidden="true">
+        <div class="rail__runner">
+          <i class="rail__square rail__square--large"></i>
+          <i class="rail__square rail__square--medium"></i>
+          <i class="rail__square rail__square--small"></i>
         </div>
-      </section>
-      <section class="ticker" aria-label="Biometric recognition status">
-        <div class="ticker__track" aria-hidden="true">
-          <div class="ticker__group">
-            <span>0x004F8A: INIT_BIO_RECOGNITION // SPECIMEN_004</span>
-            <span>0x004F8A: INIT_BIO_RECOGNITION // SPECIMEN_004</span>
-          </div>
-          <div class="ticker__group" aria-hidden="true">
-            <span>0x004F8A: INIT_BIO_RECOGNITION // SPECIMEN_004</span>
-            <span>0x004F8A: INIT_BIO_RECOGNITION // SPECIMEN_004</span>
-          </div>
-        </div>
-      </section>
-      <section class="crossing-strip" aria-label="Geometric signal pattern">
-        <svg class="crossing-strip__art" viewBox="0 0 2400 140" preserveAspectRatio="none" aria-hidden="true">
-          <g class="crossing-strip__track">
-            <g id="crossing-pattern">
-              <g class="crossing-strip__lines"><path d="M0 24 H296 L398 120 H802 L900 24 H1200" /><path d="M0 120 H296 L398 24 H802 L900 120 H1200" /></g>
-              <g class="crossing-strip__markers">
-                <rect x="130" y="9" width="30" height="30" /><rect x="230" y="9" width="30" height="30" /><rect x="130" y="105" width="30" height="30" /><rect x="230" y="105" width="30" height="30" />
-                <rect x="485" y="9" width="30" height="30" /><rect x="585" y="9" width="30" height="30" /><rect x="685" y="9" width="30" height="30" /><rect x="485" y="105" width="30" height="30" /><rect x="585" y="105" width="30" height="30" /><rect x="685" y="105" width="30" height="30" />
-                <rect x="940" y="9" width="30" height="30" /><rect x="1040" y="9" width="30" height="30" /><rect x="940" y="105" width="30" height="30" /><rect x="1040" y="105" width="30" height="30" />
-              </g>
-            </g>
-            <use href="#crossing-pattern" x="1200" />
-          </g>
+      </div>
+    </section>
+
+    <!-- ИИ: Claude написал бегущие строки и график. Записи №2, №3, №4 в README -->
+    <section class="analysis" aria-label="Specimen analysis">
+      <div class="ticker" role="img" aria-label="0x004F8A INIT_BIO_RECOGNITION // SPECIMEN_004"></div>
+      <div class="ticker ticker--reverse" role="img"
+        aria-label="0x004F8A PROCESS COMPLETED SUCCESSFULLY // SPECIMEN_004"></div>
+      <div class="chart">
+        <svg class="chart__track" viewBox="0 0 397 265" preserveAspectRatio="xMinYMin" aria-hidden="true">
+          <path class="chart__line" d="M48.85 0V233.85H810" />
+          <rect class="path-square" width="11.7" height="11.7" x="-5.85" y="-5.85" style="--start: 65.5" />
+          <rect class="path-square" width="24.7" height="24.7" x="-12.35" y="-12.35" style="--start: 100.5" />
+          <rect class="path-square" width="11.7" height="11.7" x="-5.85" y="-5.85" style="--start: 131" />
         </svg>
-      </section>
-      <section class="circuit-gallery" aria-label="Biometric circuit patterns">
-        <svg class="circuit-art" viewBox="0 0 1384 724" role="img" aria-label="Three geometric biometric circuit diagrams">
-          <rect class="circuit-panel" x="6" y="7" width="418" height="711" />
-          <path class="circuit-connector" d="M126 126 L207 197 M93 387 V536 M307 417 L241 492 L241 535 L310 602" />
-          <rect class="circuit-node" x="60" y="67" width="66" height="66" />
-          <rect class="circuit-node" x="207" y="178" width="159" height="160" />
-          <rect class="circuit-node" x="60" y="323" width="66" height="66" />
-          <rect class="circuit-node" x="60" y="536" width="66" height="66" />
-          <rect class="circuit-node" x="301" y="363" width="66" height="66" />
-          <path class="circuit-solid" d="M174 479 H241 V535 L310 586 H374 V665 H296 V612 L228 558 H174 Z" />
-          <rect class="circuit-panel" x="439" y="7" width="469" height="711" />
-          <path class="circuit-connector" d="M633 160 H715 M598 386 L535 454 M721 386 L843 454" />
-          <rect class="circuit-node" x="566" y="126" width="66" height="66" /><rect class="circuit-node" x="715" y="126" width="66" height="66" />
-          <rect class="circuit-node" x="473" y="221" width="66" height="76" /><rect class="circuit-node" x="810" y="221" width="66" height="76" />
-          <rect class="circuit-node" x="595" y="324" width="66" height="66" /><rect class="circuit-node" x="688" y="324" width="66" height="66" />
-          <rect class="circuit-node" x="473" y="435" width="66" height="66" /><rect class="circuit-node" x="810" y="435" width="66" height="66" />
-          <rect class="circuit-node" x="566" y="532" width="66" height="66" /><rect class="circuit-node" x="715" y="532" width="66" height="66" />
-          <rect class="circuit-panel" x="923" y="7" width="446" height="711" />
-          <g transform="translate(2292 0) scale(-1 1)">
-            <path class="circuit-connector" d="M126 126 L207 197 M93 387 V536 M307 417 L241 492 L241 535 L310 602" />
-            <rect class="circuit-node" x="60" y="67" width="66" height="66" />
-            <rect class="circuit-node" x="207" y="178" width="159" height="160" />
-            <rect class="circuit-node" x="60" y="323" width="66" height="66" />
-            <rect class="circuit-node" x="60" y="536" width="66" height="66" />
-            <rect class="circuit-node" x="301" y="363" width="66" height="66" />
-            <path class="circuit-solid" d="M174 479 H241 V535 L310 586 H374 V665 H296 V612 L228 558 H174 Z" />
-          </g>
-        </svg>
-      </section>
-    </main>
-  </body>
+        <div class="chart__bars" role="img" aria-label="Bar chart of the processed data">
+          <i class="chart__bar" style="--height: 24.7cqw; --delay: 0s"></i>
+          <i class="chart__bar" style="--height: 18.8cqw; --delay: -1.05s"></i>
+          <i class="chart__bar" style="--height: 34.3cqw; --delay: -2.1s"></i>
+          <i class="chart__bar" style="--height: 10cqw; --delay: -0.35s"></i>
+          <i class="chart__bar" style="--height: 41.5cqw; --delay: -1.4s"></i>
+          <i class="chart__bar" style="--height: 18.8cqw; --delay: -2.45s"></i>
+          <i class="chart__bar" style="--height: 29.8cqw; --delay: -0.7s"></i>
+          <i class="chart__bar" style="--height: 10cqw; --delay: -1.75s"></i>
+        </div>
+        <div class="chart__specimens" aria-hidden="true">
+          <div class="chart__specimen" style="--rhythm: 1.9s; --delay: 0s"><img src="mariposa-llena.svg" alt="" /></div>
+          <div class="chart__specimen" style="--rhythm: 4.3s; --delay: -2.2s"><img src="mariposa-contorno.svg" alt="" />
+          </div>
+          <div class="chart__specimen" style="--rhythm: 3.1s; --delay: -0.8s"><img src="mariposa-llena.svg" alt="" />
+          </div>
+        </div>
+        <p class="chart__label">DATA PROCESSED</p>
+      </div>
+      <!-- ИИ: Claude написал рисунок с мигающими квадратами. Записи №1, №4 в README -->
+      <svg class="scanner" viewBox="0 0 811 427" role="img" aria-label="Pulsing scan nodes">
+        <path class="scanner__frames" d="M20 13h236v401h-236zM264 13h266v401h-266zM537 13h253v401h-253z" />
+
+        <g id="scanner-side">
+          <path class="scanner__links" d="M72 66l75.9 65.1M199 232l-58.7 68.2M137 304l69.6 57" />
+          <path class="scanner__links scanner__links--straight" d="M70 210v120" />
+          <path class="scanner__solids" d="M115 279h44v44h-44zM184 340h44v44h-44z" />
+          <path class="scanner__squares"
+            d="M51.5 47.5h37v37h-37zM133.5 109.5h90v90h-90zM51.5 191.5h37v37h-37zM51.5 311.5h37v37h-37zM186.5 213.5h37v37h-37z" />
+        </g>
+        <use href="#scanner-side" transform="translate(801) scale(-1 1)" />
+
+        <path class="scanner__links scanner__links--straight" d="M355 99.5h84" />
+        <g id="scanner-center">
+          <path class="scanner__links" d="M371 215l-75.9 65.1" />
+          <path class="scanner__squares"
+            d="M336.5 80.5h37v37h-37zM283.5 133.5h37v43h-37zM352.5 192.5h37v37h-37zM283.5 254.5h37v37h-37zM336.5 309.5h37v37h-37z" />
+        </g>
+        <use href="#scanner-center" transform="translate(794) scale(-1 1)" />
+      </svg>
+    </section>
+
+    <!-- ИИ: Claude написал спираль. Записи №2, №3 в README -->
+    <div class="circuit" aria-hidden="true"></div>
+  </main>
+
+  <!-- ИИ: Claude написал футер. Запись №2 в README -->
+  <footer class="credits">
+    <p class="credits__school">HSE ART AND<br />DESIGN SCHOOL</p>
+    <p class="credits__author" lang="ru">БРЕНДА РИВАС<br />Б26Д310</p>
+  </footer>
+</body>
+
 </html>

@@ -1,0 +1,10 @@
+<!-- ИИ: Claude нарисовал эту картинку по макету. Запись №2 в README -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 58 44" fill="#f5f5f5">
+  <g id="half">
+    <path fill-rule="evenodd" d="M0 2H11L23 14V20H26V22H15V23H5.5V20H2V18H0ZM4 5.3V15H5.5V17H9V19H19.5V15.5L9.5 5.3Z" />
+    <path fill-rule="evenodd" d="M11.5 26H26V27H23V34L14 44H5.5V32ZM14 29.5L9 34V41H12.5L20 32V29.5Z" />
+    <path fill="none" stroke="#f5f5f5" stroke-width="1.4" d="M18 .7H21.2V3.9H18ZM21.2 3.9L27 9.7V14" />
+  </g>
+  <use href="#half" transform="translate(58) scale(-1 1)" />
+  <path d="M26 14H32V20H33.5V26H32V37H26V26H24.5V20H26Z" />
+</svg>
