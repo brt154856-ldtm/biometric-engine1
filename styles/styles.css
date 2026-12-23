@@ -76,7 +76,7 @@ p {
   color: inherit;
   font: inherit;
   /* Chrome drops cursors larger than 32px near the window edge, where this button sits. */
-  cursor: url("mariposa-cursor.svg") 16 12, pointer;
+  cursor: url("../images/mariposa-cursor.svg") 16 12, pointer;
   transition: border-color 0.3s, box-shadow 0.3s;
 }
 
@@ -490,7 +490,7 @@ p {
   --tile-width: 5.03rem;
   height: 1.57rem;
   margin-block: 0.82rem 2.89rem;
-  background: url("circuito.svg") 0 50% / var(--tile-width) auto repeat-x;
+  background: url("../images/circuito.svg") 0 50% / var(--tile-width) auto repeat-x;
   animation: circuit-run 10s linear infinite;
 }
 
